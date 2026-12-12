@@ -74,7 +74,7 @@ export default function Contact() {
             <ArrowUpRight size={14} className="transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
           </a>
           <a
-            href="mailto:reinmckenyuu@gmail.com"
+            href="reinmckenyuu@gmail.com"
             data-cursor="open"
             className="group flex items-center gap-2 rounded-full bg-white px-6 py-3 font-body text-sm font-medium text-ink-950 transition-all duration-300 hover:scale-105"
           >
