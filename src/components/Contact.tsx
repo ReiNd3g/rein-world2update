@@ -65,7 +65,7 @@ export default function Contact() {
           style={{ opacity: inView ? 1 : 0, transform: inView ? 'translateY(0)' : 'translateY(20px)' }}
         >
           <a
-            href="#"
+            href="https://rein-world1.vercel.app/"
             data-cursor="open"
             className="group glass-strong flex items-center gap-2 rounded-full px-6 py-3 font-body text-sm font-medium text-white transition-all duration-300 hover:scale-105"
           >
@@ -74,7 +74,7 @@ export default function Contact() {
             <ArrowUpRight size={14} className="transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
           </a>
           <a
-            href="mailto:hello@reinsworld.dev"
+            href="mailto:reinmckenyuu@gmail.com"
             data-cursor="open"
             className="group flex items-center gap-2 rounded-full bg-white px-6 py-3 font-body text-sm font-medium text-ink-950 transition-all duration-300 hover:scale-105"
           >
@@ -82,7 +82,7 @@ export default function Contact() {
             Get In Touch
           </a>
           <a
-            href="#"
+            href="https://www.facebook.com/rein.schli3ffen"
             data-cursor="open"
             className="group flex items-center gap-2 rounded-full border border-white/20 px-6 py-3 font-body text-sm font-medium text-white/80 transition-all duration-300 hover:scale-105 hover:text-white"
           >
