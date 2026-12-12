@@ -17,14 +17,14 @@ export default function Footer() {
           {/* Links */}
           <div className="mt-8 flex flex-wrap items-center justify-center gap-6">
             <a
-              href="#"
+              href="https://rein-world1.vercel.app/"
               data-cursor="open"
               className="font-body text-sm text-white/50 transition-colors hover:text-white"
             >
               Main Portfolio
             </a>
             <a
-              href="#contact"
+              href="minbhonethant234@gmail.com"
               data-cursor="hover"
               className="font-body text-sm text-white/50 transition-colors hover:text-white"
             >
@@ -36,12 +36,12 @@ export default function Footer() {
           <div className="mt-6 flex items-center gap-3">
             {[
               { icon: Github, label: 'GitHub' },
-              { icon: Linkedin, label: 'LinkedIn' },
+              { icon: Facebook, label: 'Facebook' },
               { icon: Mail, label: 'Email' },
             ].map(({ icon: Icon, label }) => (
               <a
                 key={label}
-                href="#"
+                href="https://github.com/ReiNd3g"
                 data-cursor="open"
                 aria-label={label}
                 className="glass flex h-10 w-10 items-center justify-center rounded-full text-white/50 transition-all duration-300 hover:scale-110 hover:text-white"
