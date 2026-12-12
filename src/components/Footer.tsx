@@ -36,7 +36,7 @@ export default function Footer() {
           <div className="mt-6 flex items-center gap-3">
             {[
               { icon: Github, label: 'GitHub' },
-              { icon: LinkedIn, label: 'LinkedIn' },
+              { icon: Linkedin, label: 'LinkedIn' },
               { icon: Mail, label: 'Email' },
             ].map(({ icon: Icon, label }) => (
               <a
